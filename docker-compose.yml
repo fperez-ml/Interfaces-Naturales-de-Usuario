@@ -1,0 +1,10 @@
+services:
+  multimodal-ui:
+    build: .
+    container_name: voice-gesture-ui
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./app:/app
+    environment:
+      - WATCHFILES_FORCE_POLLING=true
